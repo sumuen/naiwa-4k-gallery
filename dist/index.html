@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>奶蛙 16:9 4K 壁纸库 · 100 张免费自取</title>
+  <meta name="description" content="100 张奶蛙竖图扩绘重制为 16:9 4K (3840×2160) 电脑桌面壁纸，支持标签筛选、桌面预览与一键无水印下载。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="奶蛙 16:9 4K 壁纸库 · 100 张免费自取" />
+  <meta property="og:description" content="Qwen-Image-2.1 Turbo int8 扩绘 2K + Real-ESRGAN x4plus 超分 4K，全部 3840×2160 零水印自取。" />
+  <meta property="og:image" content="og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#fffaef" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preload" href="./fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="./fonts/space-mono-latin-400.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-group">
+        <span class="raft-status-pixel" data-presence="online" aria-hidden="true"></span>
+        <a href="./" class="brand-title">NAIWA // 4K GALLERY</a>
+        <span class="env-badge">3840×2160</span>
+      </div>
+      <div class="topbar-actions">
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="m20 20-3.5-3.5"></path>
+          </svg>
+          <input id="searchInput" class="search-input" type="search" placeholder="搜编号或标题，如 070" autocomplete="off" aria-label="搜索壁纸" />
+          <kbd id="searchKbd" class="search-kbd">/</kbd>
+          <button id="searchClear" class="search-clear" type="button" hidden aria-label="清空搜索">×</button>
+        </div>
+        <div class="density-toggle" role="group" aria-label="列数切换">
+          <button class="density-btn" type="button" data-cols="3" aria-pressed="false">3列</button>
+          <button class="density-btn" type="button" data-cols="4" aria-pressed="true">4列</button>
+        </div>
+        <button id="randomBtn" class="btn btn-yellow" type="button" title="随机看一张 (R)">
+          <span aria-hidden="true">⚄</span>
+          <span>随机</span>
+        </button>
+        <button id="specBtn" class="btn" type="button" title="查看生成管线与参数">管线</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="hero-card" aria-label="画廊简介">
+      <div class="hero-lead">
+        <div class="naiwa-sticker" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="50" height="50">
+            <path d="M16 55 C12 49 12 39 17 31 C18 21 22 12 32 12 C42 12 46 21 47 31 C52 39 52 49 48 55 Z" fill="#ffd440" stroke="#141111" stroke-width="3" stroke-linejoin="round"/>
+            <ellipse cx="32" cy="45" rx="12" ry="9" fill="#fff7dc"/>
+            <circle cx="24" cy="23" r="6.2" fill="#a8d58a" stroke="#141111" stroke-width="2.2"/>
+            <circle cx="40" cy="23" r="6.2" fill="#a8d58a" stroke="#141111" stroke-width="2.2"/>
+            <circle cx="24" cy="23.2" r="2.8" fill="#141111"/>
+            <circle cx="40" cy="23.2" r="2.8" fill="#141111"/>
+            <circle cx="25.1" cy="22.1" r="0.95" fill="#ffffff"/>
+            <circle cx="41.1" cy="22.1" r="0.95" fill="#ffffff"/>
+            <line x1="27" y1="33.5" x2="37" y2="33.5" stroke="#141111" stroke-width="2.6" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="hero-copy">
+          <div class="hero-title-row">
+            <h1 class="hero-title">奶蛙 16:9 4K 壁纸库</h1>
+            <span class="hero-tag-free">FREE / 零水印</span>
+          </div>
+          <p class="hero-desc">100 张奶蛙竖图扩绘重制为电脑桌面宽屏。先原生扩到 2K，再超分至 4K；点开可预览桌面效果，直接下载原图。</p>
+        </div>
+      </div>
+
+      <div class="hero-stats" aria-label="图库参数">
+        <div class="stat-cell">
+          <div class="stat-val">100</div>
+          <div class="stat-key">张壁纸</div>
+        </div>
+        <div class="stat-cell">
+          <div class="stat-val">16:9</div>
+          <div class="stat-key">3840×2160</div>
+        </div>
+        <div class="stat-cell">
+          <div class="stat-val">82.9M</div>
+          <div class="stat-key">4K 总计</div>
+        </div>
+        <div class="stat-cell">
+          <div class="stat-val">2K→4K</div>
+          <div class="stat-key">Turbo+ESRGAN</div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="filter-strip" aria-label="分类筛选">
+      <div id="filterTabs" class="filter-tabs"></div>
+      <div class="filter-meta">
+        <span id="resultCounter" class="result-counter">显示 100 / 100</span>
+      </div>
+    </nav>
+
+    <section id="galleryGrid" class="gallery-grid" data-cols="4" aria-label="壁纸网格"></section>
+
+    <div id="emptyState" class="empty-state" hidden>
+      <h3>没找到匹配的奶蛙</h3>
+      <p>换个关键词，或者切回「全部」看看其它 100 张。</p>
+      <button id="resetFilterBtn" class="btn btn-yellow" type="button">重置筛选</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <span class="raft-status-pixel" data-presence="online" aria-hidden="true"></span>
+        <span>奶蛙 16:9 4K 壁纸库 · 纯静态画廊 · 免费自取</span>
+      </div>
+      <div class="footer-keys">
+        <span><kbd>/</kbd>搜索</span>
+        <span><kbd>R</kbd>随机</span>
+        <span><kbd>←</kbd><kbd>→</kbd>切图</span>
+        <span><kbd>P</kbd>桌面预览</span>
+        <span><kbd>D</kbd>下载 4K</span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="toTopBtn" class="to-top" type="button" hidden aria-label="回到顶部">↑</button>
+
+  <!-- Tech Pipeline Modal -->
+  <div id="specDialog" class="dialog-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="specDialogTitle">
+    <div class="dialog-card">
+      <div class="dialog-header">
+        <h2 id="specDialogTitle" class="dialog-title">
+          <span class="raft-status-pixel" data-presence="online" aria-hidden="true"></span>
+          <span>生成管线说明</span>
+        </h2>
+        <button id="specCloseBtn" class="btn" type="button" aria-label="关闭">关闭</button>
+      </div>
+      <div class="dialog-body">
+        <div class="spec-grid">
+          <div class="spec-k">算力环境</div>
+          <div class="spec-v">Colab L4 (24 GB VRAM) 批处理</div>
+          <div class="spec-k">扩图阶段</div>
+          <div class="spec-v">Qwen-Image-2.1 Turbo <span class="mono">int8_convrot</span>，左右填充纯 <span class="mono">#FF00FF</span> 后直出原生 <span class="mono">2048×1152</span>（8 步，<span class="mono">cfg=1.0</span>，约 41s/张）</div>
+          <div class="spec-k">超分阶段</div>
+          <div class="spec-v">Real-ESRGAN x4plus <span class="mono">fp16</span>（tile 640 / pad 24）→ <span class="mono">3840×2160</span>（约 11s/张）</div>
+          <div class="spec-k">精度对比</div>
+          <div class="spec-v">对比过 <span class="mono">bf16</span>：PSNR <span class="mono">32.9～45.3 dB</span> 肉眼几乎无差，<span class="mono">int8</span> 快约 35% 且显存余量更充裕</div>
+          <div class="spec-k">踩坑修复</div>
+          <div class="spec-v">早期 8 张残品红边、6 张接缝偏硬；把 prompt 改为显式写死移除 <span class="mono">#FF00FF</span> 并换 seed 后，14 张一遍全部返修通过</div>
+        </div>
+        <p class="dialog-note">
+          画廊前端为纯静态 HTML/CSS/JS + WebP 缩略图（总计 1.4 MB），点击任意壁纸才按需加载单张 4K 原图（单张 0.15～3.25 MB），无水印、无跟踪脚本、全部免费自取。
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+    <div class="lb-topbar">
+      <div class="lb-info">
+        <span id="lbCode" class="lb-code">#001</span>
+        <h2 id="lbTitle" class="lb-title">加载中</h2>
+        <span class="lb-status">
+          <span id="lbPixel" class="raft-status-pixel" data-presence="busy" aria-hidden="true"></span>
+          <span id="lbStatusText">加载 4K 原图...</span>
+        </span>
+      </div>
+      <div class="lb-actions">
+        <button id="lbPreviewBtn" class="btn" type="button" aria-pressed="false" title="叠加模拟桌面图标与任务栏 (P)">
+          <span aria-hidden="true">▢</span>
+          <span class="hide-xs">桌面预览</span>
+        </button>
+        <button id="lbCopyBtn" class="btn" type="button" title="复制这张壁纸的直链">
+          <span class="hide-xs">复制直链</span>
+        </button>
+        <a id="lbDownloadBtn" class="btn btn-yellow" href="#" download title="下载 3840×2160 原图 (D)">
+          <span>↓ 4K</span>
+          <span id="lbDlSize" class="mono hide-xs"></span>
+        </a>
+        <button id="lbCloseBtn" class="btn" type="button" aria-label="关闭灯箱 (Esc)">×</button>
+      </div>
+    </div>
+
+    <div class="lb-stage">
+      <button id="lbPrevBtn" class="lb-nav lb-prev" type="button" aria-label="上一张 (←)">‹</button>
+      <div id="lbFrame" class="lb-frame">
+        <img id="lbImgThumb" alt="" />
+        <img id="lbImgFull" class="lb-img-full" alt="" />
+        <div id="desktopMock" class="desktop-mock" hidden aria-hidden="true">
+          <div class="mock-icons">
+            <div class="mock-icon"><div class="mock-glyph yellow">PC</div><span>此电脑</span></div>
+            <div class="mock-icon"><div class="mock-glyph">DIR</div><span>项目</span></div>
+            <div class="mock-icon"><div class="mock-glyph sage">IMG</div><span>壁纸库</span></div>
+            <div class="mock-icon"><div class="mock-glyph">TXT</div><span>笔记</span></div>
+          </div>
+          <div class="mock-taskbar">
+            <span>NAIWA DESK</span>
+            <div class="mock-dock">
+              <span class="mock-dot active"></span>
+              <span class="mock-dot"></span>
+              <span class="mock-dot"></span>
+              <span class="mock-dot"></span>
+            </div>
+            <span>21:30 · 4K</span>
+          </div>
+        </div>
+      </div>
+      <button id="lbNextBtn" class="lb-nav lb-next" type="button" aria-label="下一张 (→)">›</button>
+    </div>
+
+    <div class="lb-bottombar">
+      <div id="lbTags" class="lb-tags"></div>
+      <div id="lbMeta" class="lb-meta">1 / 100 · 3840×2160 JPG</div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" hidden role="status" aria-live="polite"></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

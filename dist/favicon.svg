@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#fffaef" stroke="#141111" stroke-width="3.5"/>
+  <!-- Pear-shaped Naiwa body -->
+  <path d="M18 54 C14 48 14 39 18 32 C19 23 23 14 32 14 C41 14 45 23 46 32 C50 39 50 48 46 54 Z" fill="#ffd440" stroke="#141111" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cream belly -->
+  <ellipse cx="32" cy="45" rx="11" ry="8.5" fill="#fff7dc"/>
+  <!-- Left & right pale sage eye rings -->
+  <circle cx="24.5" cy="24" r="6" fill="#a8d58a" stroke="#141111" stroke-width="2.2"/>
+  <circle cx="39.5" cy="24" r="6" fill="#a8d58a" stroke="#141111" stroke-width="2.2"/>
+  <!-- Pupils -->
+  <circle cx="24.5" cy="24.2" r="2.7" fill="#141111"/>
+  <circle cx="39.5" cy="24.2" r="2.7" fill="#141111"/>
+  <circle cx="25.5" cy="23.1" r="0.9" fill="#ffffff"/>
+  <circle cx="40.5" cy="23.1" r="0.9" fill="#ffffff"/>
+  <!-- Flat calm mouth -->
+  <line x1="27.5" y1="33.5" x2="36.5" y2="33.5" stroke="#141111" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
